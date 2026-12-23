@@ -1,0 +1,6 @@
+name: "kuaishou_ops"
+title: "Kuaishou Ops"
+description: "触发词「帮我运营快手」。快手账号运营全流程：定位与人设、短视频选题脚本、封面标题、发布节奏、直播承接、评论私信互动、数据复盘。"
+category: "Social media"
+include_in_prompt: true
+version: "0.1.0"
